@@ -1,0 +1,100 @@
+/* ── SD Gutschein – Admin Styles ─────────────────────────────────────────── */
+
+.sd-gutschein-wrap { max-width: 820px; }
+
+/* ── Seitentitel ─────────────────────────────────────────────────────────── */
+.sd-page-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.sd-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    background: #1e508c;
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    border-radius: 5px;
+    letter-spacing: 0.5px;
+    flex-shrink: 0;
+}
+
+/* ── Card ────────────────────────────────────────────────────────────────── */
+.sd-card {
+    background: #fff;
+    border: 1px solid #c3c4c7;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+/* ── Tabs ────────────────────────────────────────────────────────────────── */
+.sd-tab-nav {
+    display: flex;
+    border-bottom: 1px solid #dcdcde;
+    padding: 0 20px;
+    background: #f6f7f7;
+    border-radius: 4px 4px 0 0;
+}
+.sd-tab-btn {
+    padding: 11px 18px;
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    color: #646970;
+    margin-bottom: -1px;
+    transition: color .12s, border-color .12s;
+}
+.sd-tab-btn:hover  { color: #1e508c; }
+.sd-tab-btn.active { color: #1e508c; border-bottom-color: #1e508c; background: #fff; }
+
+/* Tab-Inhalte – KRITISCH: inaktive Tabs müssen versteckt sein */
+.sd-tab-content         { display: none; padding: 22px 22px 4px; }
+.sd-tab-content.active  { display: block; }
+
+.sd-tab-content .form-table th { width: 210px; padding: 14px 10px 14px 0; }
+
+/* ── Vorschau-Buttons ────────────────────────────────────────────────────── */
+.sd-preview-actions {
+    margin: 18px 0 20px;
+    padding: 16px 20px;
+    background: #f0f4f8;
+    border-radius: 4px;
+    border-left: 3px solid #1e508c;
+}
+.sd-preview-actions .button { margin-right: 10px; }
+
+/* ── Checkout-Felder ─────────────────────────────────────────────────────── */
+.sd-gutschein-checkout-fields {
+    margin: 22px 0 14px;
+    padding: 18px 18px 4px;
+    background: #f8f9fb;
+    border: 1px solid #e0e4ea;
+    border-radius: 5px;
+    border-left: 4px solid #1e508c;
+}
+.sd-gutschein-checkout-fields h3 {
+    margin: 0 0 14px;
+    font-size: 15px;
+    color: #1e508c;
+}
+
+/* ── Order-Meta ──────────────────────────────────────────────────────────── */
+.sd-gutschein-order-meta h4 {
+    color: #1e508c;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    margin: 0 0 8px;
+}
+.sd-gutschein-order-meta code {
+    font-size: 13px;
+    letter-spacing: 1px;
+}
